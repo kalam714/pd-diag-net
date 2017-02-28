@@ -6,3 +6,5 @@ PaHaW
 *.pyc
 *.h5
 *.json
+config.bat
+node_modules
